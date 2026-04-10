@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bhargava – Java Full Stack Developer in Bangalore. Experienced in Spring Boot, React, Docker, Kubernetes, AWS, MongoDB." />
+  <meta name="keywords" content="Bhargava, Java Developer Bangalore, Full Stack Developer, Spring Boot, React, AWS, Kubernetes" />
+  <meta name="author" content="Bhargava" />
+  <meta property="og:title" content="Bhargava | Java Full Stack Developer" />
+  <meta property="og:description" content="Portfolio of Bhargava – Java Full Stack Developer based in Bangalore." />
+  <title>Bhargava | Java Full Stack Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- Scroll Progress Bar -->
+<div id="scroll-progress"></div>
+
+<!-- Page Loader -->
+<div id="page-loader">
+  <div class="loader-logo">&lt;Bhargava /&gt;</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">&lt;Bhargava /&gt;</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#certifications" class="nav-link">Certifications</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="home">
+  <div class="hero-particles"></div>
+<div class="hero-bg">
+    <div class="hero-grid"></div>
+  </div>
+  <div class="hero-container">
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-up">
+        <span class="badge-dot"></span> Available for Opportunities
+      </div>
+      <h1 class="hero-title animate-fade-up delay-1">
+        Hi, I'm <span class="gradient-text">Bhargava</span>
+      </h1>
+      <h2 class="hero-subtitle animate-fade-up delay-2">
+        <span class="typing-text" id="typingText"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-location animate-fade-up delay-3">
+        <i class="fas fa-map-marker-alt"></i> Bangalore, India
+      </p>
+      <p class="hero-desc animate-fade-up delay-3">
+        Passionate Java Full Stack Developer with hands-on experience building scalable enterprise applications using Spring Boot, React, Docker, and cloud technologies. Committed to writing clean, efficient code that drives business value.
+      </p>
+      <div class="hero-buttons animate-fade-up delay-4">
+        <a href="resume.pdf" download class="btn btn-primary">
+          <i class="fas fa-download"></i> Download Resume
+        </a>
+        <a href="#projects" class="btn btn-secondary">
+          <i class="fas fa-code"></i> View Projects
+        </a>
+      </div>
+      <div class="hero-socials animate-fade-up delay-4">
+        <a href="https://github.com/" target="_blank" class="social-link" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" class="social-link" aria-label="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:doranalabhargavroyal@gmail.com" class="social-link" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual animate-fade-left delay-2">
+      <div class="code-card">
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-title">Developer.java</span>
+        </div>
+        <pre class="code-body"><code><span class="kw">public class</span> <span class="cls">Bhargava</span> {
+
+  <span class="kw">private</span> String role =
+    <span class="str">"Java Full Stack Dev"</span>;
+  <span class="kw">private</span> String location =
+    <span class="str">"Bangalore, India"</span>;
+
+  <span class="kw">public</span> String[] getSkills() {
+    <span class="kw">return new</span> String[]{
+      <span class="str">"Spring Boot"</span>,
+      <span class="str">"React.js"</span>,
+      <span class="str">"Docker"</span>,
+      <span class="str">"Kubernetes"</span>,
+      <span class="str">"AWS"</span>
+    };
+  }
+
+  <span class="kw">public</span> String getPassion() {
+    <span class="kw">return</span> <span class="str">"Building scalable"</span>
+      + <span class="str">" solutions!"</span>;
+  }
+}</code></pre>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll Down</span>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Who I Am</span>
+      <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-photo-wrap animate-fade-right">
+        <div class="photo-frame">
+          <img src="profile.jpg" alt="Bhargava – Java Full Stack Developer" class="profile-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="photo-placeholder" style="display:none;">
+            <i class="fas fa-user"></i>
+          </div>
+          <div class="photo-badge">
+            <i class="fas fa-code"></i> Full Stack
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-num">1+</span>
+            <span class="stat-label">Years Exp</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">5+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-content animate-fade-left">
+        <h3>A Passionate Developer from Bangalore</h3>
+        <p>I'm a Java Full Stack Developer with expertise in building end-to-end web applications. My journey started with a deep curiosity about how software systems work, and it has grown into a professional career focused on crafting efficient, scalable solutions.</p>
+        <p>At Zenon Systems, I've contributed to enterprise-level projects, working with modern tech stacks including Spring Boot microservices, React frontends, containerized deployments with Docker & Kubernetes, and cloud infrastructure on AWS.</p>
+        <p>I'm a quick learner who thrives in collaborative environments and is passionate about writing clean, maintainable code that makes a real impact.</p>
+        <div class="about-tags">
+          <span class="tag">Problem Solver</span>
+          <span class="tag">Team Player</span>
+          <span class="tag">Fast Learner</span>
+          <span class="tag">Clean Code</span>
+          <span class="tag">Agile</span>
+        </div>
+        <div class="about-cta">
+          <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
+          <a href="resume.pdf" download class="btn btn-outline"><i class="fas fa-file-pdf"></i> View Resume</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EXPERIENCE ========== -->
+<section class="section section-alt" id="experience">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Career</span>
+      <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item animate-fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-header">
+            <div>
+              <h3 class="timeline-role">Java Full Stack Developer</h3>
+              <div class="timeline-company">
+                <i class="fas fa-building"></i> Zenon Systems
+              </div>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-date"><i class="fas fa-calendar"></i> 2023 – Present</span>
+              <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Bangalore</span>
+              <span class="timeline-badge">Full Time</span>
+            </div>
+          </div>
+          <ul class="timeline-bullets">
+            <li>Developed and maintained RESTful APIs using Spring Boot, serving 10,000+ daily requests with 99.9% uptime</li>
+            <li>Built responsive React.js frontends integrated with backend microservices, improving user engagement by 30%</li>
+            <li>Containerized applications using Docker and orchestrated deployments with Kubernetes on AWS EKS</li>
+            <li>Implemented CI/CD pipelines using Jenkins and GitHub Actions, reducing deployment time by 40%</li>
+            <li>Worked with MongoDB and MySQL databases, optimizing queries for performance improvements</li>
+            <li>Collaborated in Agile sprints, participated in code reviews, and mentored junior developers</li>
+          </ul>
+          <div class="timeline-tech">
+            <span class="tech-badge">Java</span>
+            <span class="tech-badge">Spring Boot</span>
+            <span class="tech-badge">React.js</span>
+            <span class="tech-badge">Docker</span>
+            <span class="tech-badge">Kubernetes</span>
+            <span class="tech-badge">AWS</span>
+            <span class="tech-badge">MongoDB</span>
+            <span class="tech-badge">MySQL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Portfolio</span>
+      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+    </div>
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card animate-fade-up">
+        <div class="project-header">
+          <div class="project-icon"><i class="fas fa-users-cog"></i></div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <h3 class="project-title">Employee Management System</h3>
+        <p class="project-desc">A full-stack CRUD application for managing employee records with authentication, role-based access control, and department management. Features a responsive React dashboard with real-time updates.</p>
+        <div class="project-tech">
+          <span>Java</span><span>Spring Boot</span><span>React</span><span>MySQL</span><span>JWT</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status done"><i class="fas fa-check-circle"></i> Completed</span>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card animate-fade-up delay-1">
+        <div class="project-header">
+          <div class="project-icon"><i class="fas fa-piggy-bank"></i></div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <h3 class="project-title">Empower Retirement Portal</h3>
+        <p class="project-desc">Enterprise retirement management portal with secure login, portfolio tracking, fund management, and reporting dashboards. Handles complex financial calculations with high accuracy.</p>
+        <div class="project-tech">
+          <span>Spring Boot</span><span>React</span><span>MongoDB</span><span>AWS</span><span>Docker</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status done"><i class="fas fa-check-circle"></i> Completed</span>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card animate-fade-up delay-2">
+        <div class="project-header">
+          <div class="project-icon"><i class="fas fa-hospital"></i></div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <h3 class="project-title">Health Clinic Management</h3>
+        <p class="project-desc">A comprehensive clinic management system with patient registration, appointment scheduling, doctor availability, prescription management, and billing integration.</p>
+        <div class="project-tech">
+          <span>Java</span><span>Spring Boot</span><span>React</span><span>MySQL</span><span>REST API</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status done"><i class="fas fa-check-circle"></i> Completed</span>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card animate-fade-up delay-1">
+        <div class="project-header">
+          <div class="project-icon"><i class="fas fa-coffee"></i></div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <h3 class="project-title">CoffeeConnect Shop</h3>
+        <p class="project-desc">An e-commerce platform for coffee lovers with product catalog, cart management, order tracking, payment gateway integration, and an admin dashboard for inventory management.</p>
+        <div class="project-tech">
+          <span>React</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span><span>Redux</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status done"><i class="fas fa-check-circle"></i> Completed</span>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card animate-fade-up delay-2">
+        <div class="project-header">
+          <div class="project-icon"><i class="fas fa-cloud"></i></div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <h3 class="project-title">CloudTask Manager</h3>
+        <p class="project-desc">A cloud-based task management app with real-time collaboration, Kanban boards, file attachments, team workspaces, and notification system. Deployed on AWS with auto-scaling.</p>
+        <div class="project-tech">
+          <span>Spring Boot</span><span>React</span><span>AWS</span><span>Kubernetes</span><span>WebSocket</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-status progress"><i class="fas fa-spinner"></i> In Progress</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Technical Expertise</span>
+      <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+    </div>
+    <div class="skills-layout">
+      <div class="skill-category animate-fade-up">
+        <h3><i class="fas fa-server"></i> Backend</h3>
+        <div class="skill-item">
+          <div class="skill-info"><span>Java</span><span>90%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Spring Boot</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Microservices</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>REST APIs</span><span>88%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Node.js</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+        </div>
+      </div>
+      <div class="skill-category animate-fade-up delay-1">
+        <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
+        <div class="skill-item">
+          <div class="skill-info"><span>React.js</span><span>82%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>JavaScript</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>HTML5 / CSS3</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Redux</span><span>72%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+        </div>
+      </div>
+      <div class="skill-category animate-fade-up delay-2">
+        <h3><i class="fas fa-database"></i> Databases</h3>
+        <div class="skill-item">
+          <div class="skill-info"><span>MySQL</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>MongoDB</span><span>78%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>PostgreSQL</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+        </div>
+      </div>
+      <div class="skill-category animate-fade-up delay-1">
+        <h3><i class="fas fa-cloud"></i> DevOps & Cloud</h3>
+        <div class="skill-item">
+          <div class="skill-info"><span>Docker</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Kubernetes</span><span>72%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>AWS</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Git / CI/CD</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="badges-row animate-fade-up">
+      <div class="badge-item"><i class="fab fa-java"></i><span>Java</span></div>
+      <div class="badge-item"><i class="fas fa-leaf"></i><span>Spring Boot</span></div>
+      <div class="badge-item"><i class="fab fa-react"></i><span>React</span></div>
+      <div class="badge-item"><i class="fab fa-docker"></i><span>Docker</span></div>
+      <div class="badge-item"><i class="fas fa-dharmachakra"></i><span>Kubernetes</span></div>
+      <div class="badge-item"><i class="fab fa-aws"></i><span>AWS</span></div>
+      <div class="badge-item"><i class="fas fa-database"></i><span>MongoDB</span></div>
+      <div class="badge-item"><i class="fas fa-database"></i><span>MySQL</span></div>
+      <div class="badge-item"><i class="fab fa-git-alt"></i><span>Git</span></div>
+      <div class="badge-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CERTIFICATIONS ========== -->
+<section class="section" id="certifications">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Achievements</span>
+      <h2 class="section-title">My <span class="gradient-text">Certifications</span></h2>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card animate-fade-up">
+        <div class="cert-icon"><i class="fas fa-code"></i></div>
+        <div class="cert-content">
+          <h3>Java Full Stack Development</h3>
+          <p class="cert-org"><i class="fas fa-graduation-cap"></i> QSpiders</p>
+          <p class="cert-desc">Comprehensive training in Java, Spring Boot, React, and database technologies.</p>
+          <span class="cert-badge">Core Certification</span>
+        </div>
+      </div>
+      <div class="cert-card animate-fade-up delay-1">
+        <div class="cert-icon"><i class="fas fa-globe"></i></div>
+        <div class="cert-content">
+          <h3>Web Development Bootcamp</h3>
+          <p class="cert-org"><i class="fas fa-graduation-cap"></i> Globus</p>
+          <p class="cert-desc">Intensive web development training covering frontend and backend technologies.</p>
+          <span class="cert-badge">Professional</span>
+        </div>
+      </div>
+      <div class="cert-card animate-fade-up delay-2">
+        <div class="cert-icon"><i class="fab fa-aws"></i></div>
+        <div class="cert-content">
+          <h3>Cloud & DevOps Fundamentals</h3>
+          <p class="cert-org"><i class="fas fa-graduation-cap"></i> Cuvette</p>
+          <p class="cert-desc">AWS, Docker, Kubernetes, and CI/CD pipeline implementation training.</p>
+          <span class="cert-badge">Cloud</span>
+        </div>
+      </div>
+      <div class="cert-card animate-fade-up delay-1">
+        <div class="cert-icon"><i class="fas fa-database"></i></div>
+        <div class="cert-content">
+          <h3>SQL & Database Management</h3>
+          <p class="cert-org"><i class="fas fa-graduation-cap"></i> SQL Certification</p>
+          <p class="cert-desc">Advanced SQL, database design, query optimization, and performance tuning.</p>
+          <span class="cert-badge">Database</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="section section-alt" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Let's Connect</span>
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      <p class="section-sub">Have an opportunity or just want to say hi? My inbox is always open!</p>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-info animate-fade-right">
+        <div class="contact-card">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:doranalabhargavroyal@gmail.com">doranalabhargavroyal@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <i class="fab fa-linkedin"></i>
+          <div>
+            <h4>LinkedIn</h4>
+            <a href="https://linkedin.com/" target="_blank">linkedin.com/in/bhargava</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <i class="fab fa-github"></i>
+          <div>
+            <h4>GitHub</h4>
+            <a href="https://github.com/" target="_blank">github.com/bhargava</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h4>Location</h4>
+            <span>Bangalore, Karnataka, India</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form animate-fade-left" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject *</label>
+          <input type="text" id="subject" name="subject" placeholder="Job Opportunity / Collaboration / Hello" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity or project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-check-circle"></i> Message sent successfully! I'll get back to you soon.
+        </div>
+        <div class="form-error" id="formError">
+          <i class="fas fa-exclamation-circle"></i> Something went wrong. Please try emailing directly.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <span class="footer-logo">&lt;Bhargava /&gt;</span>
+      <p>Java Full Stack Developer · Bangalore, India</p>
+      <div class="footer-socials">
+        <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:doranalabhargavroyal@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+      <p class="footer-copy">© 2026 Bhargava. Built with ❤️ and lots of ☕</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
